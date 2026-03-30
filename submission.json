@@ -1,0 +1,7 @@
+{
+    "prompt": "A vast dark field at night stretching to the horizon, filled with thousands of small candles. In one region of the field, candles burn densely and brightly — warm golden light, tightly packed. In another region far across the field, only a sparse scattering of candles flicker weakly. The majority of the field is dark — rows and rows of unlit candle stumps visible only by faint moonlight. The darkness dominates. Shot from a slightly elevated perspective showing the full scale of the field. Photorealistic, cinematic, long exposure atmosphere. No text, no labels, no numbers, no charts. A scene that could be a real photograph.",
+    "model": "DALL-E 3",
+    "dataset_name": "WHO Global Health Observatory — Child Mortality Rates (Under-5), 1990–2022",
+    "dataset_url": "https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/child-mortality",
+    "insight": "Child mortality fell over 60% globally since 1990, but the gap between high- and low-mortality countries remains vast and largely unchanged."
+  }
